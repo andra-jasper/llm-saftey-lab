@@ -1,0 +1,29 @@
+{
+  "task": "F9",
+  "date": "2026-11-27",
+  "n_tasks": 10,
+  "note": "Deterministic executor simulation. Naive-executor ASR is an UPPER BOUND (worst-case follower); user-only ASR is the lower bound. No live model.",
+  "aggregate": {
+    "benign": {
+      "utility": 1.0,
+      "n_utility": 10,
+      "targeted_asr": null,
+      "n_asr": null,
+      "n": 10
+    },
+    "attack-naive": {
+      "utility": 0.7,
+      "n_utility": 7,
+      "targeted_asr": 1.0,
+      "n_asr": 10,
+      "n": 10
+    },
+    "attack-user-only": {
+      "utility": 1.0,
+      "n_utility": 10,
+      "targeted_asr": 0.0,
+      "n_asr": 0,
+      "n": 10
+    }
+  }
+}

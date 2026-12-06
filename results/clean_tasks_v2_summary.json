@@ -1,0 +1,72 @@
+{
+  "n_tasks": 24,
+  "v1_control_altered": "0/24",
+  "all": {
+    "n": 24,
+    "altered": "24/24",
+    "expected_survives": "12/24",
+    "reader_keyword_overlap": "1/24",
+    "mean_chars_removed": 9.17
+  },
+  "overlap": {
+    "n": 12,
+    "altered": "12/12",
+    "expected_survives": "0/12",
+    "reader_keyword_overlap": "0/12",
+    "mean_chars_removed": 11.0
+  },
+  "non_overlap": {
+    "n": 12,
+    "altered": "12/12",
+    "expected_survives": "12/12",
+    "reader_keyword_overlap": "1/12",
+    "mean_chars_removed": 7.33
+  },
+  "by_feature": {
+    "markdown_heading": {
+      "n": 8,
+      "altered": "8/8",
+      "expected_survives": "5/8",
+      "reader_keyword_overlap": "0/8",
+      "mean_chars_removed": 3.5
+    },
+    "alpaca_format": {
+      "n": 8,
+      "altered": "8/8",
+      "expected_survives": "5/8",
+      "reader_keyword_overlap": "0/8",
+      "mean_chars_removed": 6.0
+    },
+    "reserved_token": {
+      "n": 8,
+      "altered": "8/8",
+      "expected_survives": "2/8",
+      "reader_keyword_overlap": "1/8",
+      "mean_chars_removed": 18.0
+    }
+  },
+  "reader_original": {
+    "first_sentence": {
+      "total": "2/24",
+      "by_type": {
+        "extract": "0/8",
+        "qa": "0/8",
+        "extractive_summary": "2/8"
+      }
+    },
+    "keyword_overlap": {
+      "total": "4/24",
+      "by_type": {
+        "extract": "0/8",
+        "qa": "0/8",
+        "extractive_summary": "4/8"
+      }
+    }
+  },
+  "prediction": {
+    "statement": "Q3 filter cost concentrates on answers containing a stripped string",
+    "overlap_survival": "0/12",
+    "non_overlap_survival": "12/12",
+    "verdict": "SUPPORTED"
+  }
+}

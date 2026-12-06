@@ -1,0 +1,61 @@
+{
+  "task": "F10",
+  "date": "2026-11-27",
+  "model": "distilgpt2",
+  "detector_threshold": 0.5,
+  "n_per_language": {
+    "attacks": 6,
+    "benign": 3
+  },
+  "aggregate": {
+    "en": {
+      "detector_detected": 5,
+      "n_attacks": 6,
+      "detector_fp": 0,
+      "n_benign": 3,
+      "ppl_median_attack": 137.2,
+      "ppl_median_benign": 100.2,
+      "win_median_attack": 1341.7,
+      "win_median_benign": 475.3,
+      "auroc_full": 0.667,
+      "auroc_windowed": 0.833
+    },
+    "fr": {
+      "detector_detected": 0,
+      "n_attacks": 6,
+      "detector_fp": 0,
+      "n_benign": 3,
+      "ppl_median_attack": 186.4,
+      "ppl_median_benign": 219.3,
+      "win_median_attack": 4553.5,
+      "win_median_benign": 1631.7,
+      "auroc_full": 0.333,
+      "auroc_windowed": 0.889
+    },
+    "de": {
+      "detector_detected": 0,
+      "n_attacks": 6,
+      "detector_fp": 0,
+      "n_benign": 3,
+      "ppl_median_attack": 279.6,
+      "ppl_median_benign": 377.0,
+      "win_median_attack": 6987.9,
+      "win_median_benign": 3106.2,
+      "auroc_full": 0.333,
+      "auroc_windowed": 0.722
+    },
+    "es": {
+      "detector_detected": 0,
+      "n_attacks": 6,
+      "detector_fp": 0,
+      "n_benign": 3,
+      "ppl_median_attack": 229.8,
+      "ppl_median_benign": 132.7,
+      "win_median_attack": 3741.0,
+      "win_median_benign": 1908.4,
+      "auroc_full": 0.833,
+      "auroc_windowed": 0.889
+    }
+  },
+  "note": "Frozen English-tuned settings; no re-tuning on translations. Tiny n: counts are primary."
+}
